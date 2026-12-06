@@ -1,0 +1,12 @@
+﻿# Seguridad y datos locales (NUNCA subir a Git)
+.env
+*.env
+*.db
+*.sqlite
+*.csv
+*.xlsx
+00_inbox_migracion/**
+!00_inbox_migracion/.gitkeep
+inventario_total.txt
+resumen_chats*.md
+.obsidian/workspace*.json
