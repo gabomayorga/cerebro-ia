@@ -1,4 +1,4 @@
-﻿# Cerebro IA — Índice Maestro
+# Cerebro IA — Índice Maestro
 
 Repositorio personal de conocimiento, proyectos, marcos operativos, sistemas técnicos y gestión personal.
 

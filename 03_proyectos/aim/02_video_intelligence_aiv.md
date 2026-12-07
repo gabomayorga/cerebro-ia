@@ -1,4 +1,4 @@
-﻿# AIM - Video Intelligence (AIV)
+# AIM - Video Intelligence (AIV)
 
 ## Flujo Tecnico (FFmpeg y Automatizacion)
 

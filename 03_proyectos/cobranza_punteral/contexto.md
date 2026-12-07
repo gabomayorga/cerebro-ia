@@ -1,4 +1,4 @@
-﻿# Contexto: Cobranza Punteral
+# Contexto: Cobranza Punteral
 ## Objetivo
 Automatizar el proceso de cobranza de Punteral.
 

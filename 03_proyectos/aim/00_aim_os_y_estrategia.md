@@ -1,4 +1,4 @@
-﻿# AIM — OS y Estrategia de Agencia
+# AIM — OS y Estrategia de Agencia
 
 ## 1. Posicionamiento y Modelo de Negocio
 - **Qué es AIM:** *Growth Partner* y sistema comercial para negocios establecidos (idealmente +$10K/mes) que buscan crecimiento medible alineando oferta, contenido audiovisual, pauta paga y conversión/ventas.
