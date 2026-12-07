@@ -10,3 +10,9 @@
 inventario_total.txt
 resumen_chats*.md
 .obsidian/workspace*.json
+
+# Artefactos de grafo y entornos locales
+graphify-out/
+.venv/
+.env
+
